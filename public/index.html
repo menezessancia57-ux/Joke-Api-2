@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joke Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Joke Generator</h1>
+    <p class="subtitle">Enter your name and get a random joke!</p>
+
+    <form action="/joke" method="POST" class="joke-form">
+      <div class="form-group">
+        <label for="userName">Your Name:</label>
+        <input 
+          type="text" 
+          id="userName" 
+          name="userName" 
+          placeholder="Enter your name" 
+          required
+        >
+      </div>
+
+      <button type="submit" class="btn btn-primary">Get a Joke</button>
+    </form>
+
+    <p class="footer-text">Powered by JokeAPI</p>
+  </div>
+</body>
+</html>
